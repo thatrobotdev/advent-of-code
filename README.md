@@ -3,6 +3,11 @@
 These are ny solutions for the Advent of Code programming challenges! Check out the challenge here: https://adventofcode.com/
 
 ## Solutions
+
+### 2024
+
+Built with [Deno](https://deno.com/).
+
 ### 2021
 
 * Day 1: Sonar Sweep - [C++](2021/1/main.cpp)
