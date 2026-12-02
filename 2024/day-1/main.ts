@@ -20,7 +20,7 @@ async function separateLists(inputFile: string) {
 }
 
 // Part 1
-export async function getTotalDistance(inputFile = "2024/day/1/input") {
+export async function getTotalDistance(inputFile = "input") {
   let totalDistance = 0;
 
   // Separate lists in input
@@ -40,7 +40,7 @@ export async function getTotalDistance(inputFile = "2024/day/1/input") {
 }
 
 // Part 2
-export async function getSimilarityScore(inputFile = "2024/day/1/input") {
+export async function getSimilarityScore(inputFile = "input") {
   let totalSimilarityScore = 0;
 
   // Separate lists in input
