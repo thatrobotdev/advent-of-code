@@ -1,8 +1,10 @@
+# Advent of Code (inputs, outputs, scratch notes, and built binaries)
 prompt.md
 test-input.txt
 input.txt
 input
 output.txt
+solution
 
 ## macOS.gitignore (https://github.com/github/gitignore/blob/master/Global/macOS.gitignore)
 
@@ -157,7 +159,6 @@ _deps
 *.exe
 *.out
 *.app
-2021/1/1
 
 ## Python.gitignore (https://github.com/github/gitignore/blob/master/Python.gitignore)
 # Byte-compiled / optimized / DLL files
